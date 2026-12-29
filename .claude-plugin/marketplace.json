@@ -1,0 +1,16 @@
+{
+  "name": "thienan-ke-hoach-ky-thuat",
+  "owner": {
+    "name": "Phòng Kế hoạch Kỹ thuật"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Kế hoạch Kỹ thuật: 13 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-ke-hoach-ky-thuat",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Kế hoạch Kỹ thuật: 13 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
